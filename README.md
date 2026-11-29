@@ -143,3 +143,102 @@ All 100 records were retained, including the seven records classified as Cancell
 No records were removed merely because their delivery status was not Delivered or because their sale date was invalid.
 
 This approach preserves the distinction between data quality issues and business transaction status.
+
+4. AI-Assisted Development Process
+
+4.1 Development Approach
+
+The dashboard was developed with assistance from ChatGPT.
+
+The development process followed an iterative approach:
+
+1. Analyze the challenge requirements and dataset structure.
+2. Define business questions and analytical objectives.
+3. Prepare and validate the dataset using Python and Pandas.
+4. Design the dashboard architecture and visual identity.
+5. Generate the HTML, CSS, and JavaScript implementation.
+6. Test filtering logic, calculations, charts, and table behavior.
+7. Publish the final HTML application using GitHub Pages.
+
+AI was used as a development assistant, not as a substitute for data validation or technical decision-making.
+
+4.2 Initial Development Prompt
+
+The initial development instructions established the following requirements:
+
+- Create a single-file HTML sales dashboard.
+- Use the sanitized Porsche sales dataset.
+- Adopt a premium visual identity inspired by Porsche.
+- Combine executive indicators with analytical exploration.
+- Include interactive and combinable filters.
+- Use Chart.js for data visualization.
+- Include a detailed sales records table.
+- Preserve all 100 records.
+- Avoid exposing personally identifying information.
+- Distinguish recorded sales value from delivered sales value.
+- Handle invalid dates without inventing corrections.
+- Ensure the application works as a standalone HTML file.
+
+4.3 Iterative Refinement
+
+The initial implementation was refined through several development stages.
+
+Stage 1: Data Engine
+
+A JavaScript filtering and calculation engine was developed and tested independently.
+
+It included:
+
+- Multiple-value filtering.
+- Combined filters.
+- Date-range filtering.
+- Dynamic filter options.
+- Executive KPI calculations.
+- Handling of records with invalid dates.
+
+The independent filter engine passed eight validation tests.
+
+Stage 2: Dashboard Implementation
+
+The dashboard was generated as a single HTML file, with embedded sales data and JavaScript logic.
+
+The interface included:
+
+- Six interactive categorical filters.
+- Two date-range controls.
+- Four executive indicators.
+- Four analytical charts.
+- A detailed sales table with pagination.
+
+Stage 3: Functional Validation
+
+The published application was manually tested.
+
+The tests confirmed that:
+
+- The dashboard loads in the browser.
+- Filters update the displayed information.
+- Multiple filters work together.
+- Charts respond to filter changes.
+- The table reflects the selected filters.
+- The application works on a mobile device.
+
+4.4 Technical Decisions
+
+Several decisions were made to preserve data integrity:
+
+- Invalid dates were not automatically corrected.
+- Cancelled records were preserved.
+- Currency was not assumed because the dataset did not establish a reliable currency unit.
+- Recorded value was kept separate from delivered value.
+- Personally identifying fields were excluded from the public dataset.
+
+These decisions were made to avoid misleading business interpretations.
+
+4.5 AI Usage and Human Validation
+
+ChatGPT assisted with architecture, code generation, debugging, data analysis, and documentation.
+
+The developer reviewed the dataset, validated numerical results, executed independent tests, and manually checked the published dashboard.
+
+The final implementation was therefore developed through an iterative human-guided process rather than accepting AI-generated output without verification.
