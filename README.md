@@ -242,3 +242,129 @@ ChatGPT assisted with architecture, code generation, debugging, data analysis, a
 The developer reviewed the dataset, validated numerical results, executed independent tests, and manually checked the published dashboard.
 
 The final implementation was therefore developed through an iterative human-guided process rather than accepting AI-generated output without verification.
+
+5. Architecture and Technologies
+
+5.1 Application Architecture
+
+PORSCHE | SALES INTELLIGENCE uses a lightweight client-side architecture.
+
+The application is delivered as a single HTML file containing the interface, styles, JavaScript logic, and embedded sales dataset.
+
+The browser performs filtering, KPI calculations, chart updates, and table rendering without requiring a dedicated backend or database.
+
+Architecture flow:
+
+Sanitized Excel Dataset
+          |
+          v
+Python + Pandas
+          |
+          v
+Data Validation and Transformation
+          |
+          v
+JSON Export and Validation
+          |
+          v
+Single HTML Application
+          |
+          +---- HTML: Structure
+          |
+          +---- CSS: Visual Design
+          |
+          +---- JavaScript: Filtering and Calculations
+          |
+          +---- Embedded JSON: Sales Records
+          |
+          +---- Chart.js: Data Visualization
+          |
+          v
+Browser
+          |
+          v
+GitHub Pages
+
+5.2 Technology Stack
+
+Technology| Role
+Python| Data preparation and validation
+Pandas| Data transformation and analysis
+JSON| Structured data exchange and embedding
+HTML5| Dashboard structure
+CSS3| Layout, styling, and responsiveness
+JavaScript| Filtering, calculations, and interactions
+Chart.js| Interactive charts
+Google Colab| Cloud-based development environment
+GitHub| Source code repository
+GitHub Pages| Public application hosting
+
+5.3 Dashboard Components
+
+The application contains the following components:
+
+Executive Indicators
+
+- Filtered record count.
+- Total recorded value.
+- Delivered value.
+- Cancelled record count.
+
+Interactive Filters
+
+- Porsche model.
+- Model year.
+- State.
+- City.
+- Payment method.
+- Delivery status.
+- Start date.
+- End date.
+
+Analytical Visualizations
+
+- Top 10 models by recorded value.
+- Delivery status distribution.
+- Monthly recorded value.
+- Payment method distribution.
+
+Sales Data Explorer
+
+- Detailed sales records.
+- Pagination.
+- Filter-dependent table updates.
+- Display of invalid dates.
+
+5.4 Filtering and Calculation Logic
+
+Filters operate cumulatively.
+
+When a selection changes, the dashboard updates its indicators, charts, and table using the filtered dataset.
+
+The application also supports dependent city options based on selected states.
+
+Date-range filtering excludes records without valid sale dates because those records cannot be reliably assigned to a time interval.
+
+5.5 Deployment Architecture
+
+The application is hosted through GitHub Pages.
+
+The repository contains the HTML application, which is served directly to visitors through a public web address.
+
+No server-side application or database connection is required.
+
+Chart.js is loaded through a CDN, so an internet connection is required for the chart library to load correctly.
+
+5.6 Design Principles
+
+The visual design follows a premium automotive aesthetic inspired by Porsche.
+
+The interface uses:
+
+- Dark graphite and obsidian backgrounds.
+- Red accent elements.
+- White and titanium-grey typography.
+- A structured executive layout.
+- Responsive components for smaller screens.
+
+The design aims to balance visual identity, readability, and analytical functionality.
