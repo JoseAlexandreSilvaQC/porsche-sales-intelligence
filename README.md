@@ -368,3 +368,73 @@ The interface uses:
 - Responsive components for smaller screens.
 
 The design aims to balance visual identity, readability, and analytical functionality.
+
+6. Deployment and Project Evidence
+
+6.1 Public Repository
+
+The source code is available in a public GitHub repository:
+
+Repository:
+https://github.com/josealexandresilvaqc/porsche-sales-intelligence
+
+6.2 Live Dashboard
+
+The dashboard is publicly accessible through GitHub Pages:
+
+Live Application:
+https://josealexandresilvaqc.github.io/porsche-sales-intelligence/
+
+6.3 Deployment Process
+
+The deployment followed these steps:
+
+1. Generated the final HTML application using Google Colab.
+2. Downloaded the "index.html" file.
+3. Created a public GitHub repository.
+4. Uploaded the HTML file to the repository root.
+5. Enabled GitHub Pages using the "main" branch and root directory.
+6. Accessed the published application through its public URL.
+7. Tested the dashboard in a mobile browser.
+
+6.4 Functional Evidence
+
+The published application was manually tested for the following behaviors:
+
+Test| Observed result
+Dashboard loading| Successful
+KPI rendering| Successful
+Chart rendering| Successful
+Individual filters| Successful
+Combined filters| Successful
+Chart updates after filtering| Successful
+Table updates after filtering| Successful
+Mobile browser access| Successful
+
+These results represent manual functional validation, not a complete automated cross-browser or accessibility audit.
+
+6.5 Screenshots
+
+Screenshots of the published application should be added here to document its appearance and behavior.
+
+Recommended evidence:
+
+1. Full dashboard overview.
+2. Dashboard with a Porsche model filter applied.
+3. Dashboard with combined filters applied.
+4. Filtered sales table.
+
+Suggested repository structure:
+
+porsche-sales-intelligence/
+│
+├── index.html
+├── README.md
+│
+└── screenshots/
+    ├── dashboard-overview.png
+    ├── model-filter.png
+    ├── combined-filters.png
+    └── filtered-table.png
+
+The screenshots are documentation evidence and should be added after capturing the actual published application.
