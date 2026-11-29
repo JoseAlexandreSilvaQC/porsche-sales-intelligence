@@ -54,3 +54,92 @@ Analytical value: Supports the exploration of sales patterns and payment prefere
 ---
 
 Important: Recorded sales value is not automatically equivalent to realized revenue or net revenue. The dashboard preserves this distinction and does not assume that every recorded transaction was completed.
+
+3. Data Preparation and Quality
+
+3.1 Source Dataset
+
+The project uses a sanitized Porsche sales dataset containing 100 sales records.
+
+The original spreadsheet contained 21 columns, including raw and sanitized versions of the data. For the dashboard, a reduced analytical dataset was created using 10 fields:
+
+Field| Description
+sale_id| Unique sales record identifier
+sale_date| Sale date
+model| Porsche vehicle model
+model_year| Vehicle model year
+sales_price| Recorded sales price
+mileage| Vehicle mileage
+payment_method| Payment method
+city| City associated with the record
+state| State associated with the record
+delivery_status| Current delivery status
+
+Only the selected analytical fields were included in the published dashboard. Personally identifying customer and salesperson fields were excluded.
+
+3.2 Data Transformation
+
+The dataset was processed using Python and Pandas.
+
+The preparation process included:
+
+- Selection of sanitized columns.
+- Renaming columns to consistent analytical field names.
+- Conversion of sale dates into datetime values.
+- Conversion of model years into numeric values.
+- Conversion of sales prices into numeric values.
+- Conversion and validation of mileage values.
+- Standardization of the dataset structure for analytical processing.
+- Export and validation of the transformed data in JSON format.
+
+3.3 Data Quality Assessment
+
+The following validation results were obtained:
+
+Validation| Result
+Total records| 100
+Selected fields| 10
+Duplicate sale IDs| 0
+Missing values in the original dataset| 0
+Valid sale dates| 76
+Invalid sale dates| 24
+Non-numeric sales prices| 0
+Negative mileage values| 0
+
+3.4 Handling Invalid Dates
+
+During date conversion, 24 records were identified with invalid date values.
+
+Examples included dates such as:
+
+- "2024-02-30"
+- "April 31st, 2024"
+
+These values could not be interpreted as valid calendar dates.
+
+Instead of inventing corrections, the affected dates were converted to null values.
+
+The original sales records were preserved.
+
+Records with invalid dates remain available in non-temporal analyses, including financial indicators and categorical distributions. They are excluded from temporal analysis when a valid date is required, such as monthly sales visualization or date-range filtering.
+
+3.5 Financial Data Integrity
+
+The financial values were validated after numeric conversion.
+
+Metric| Validated result
+Total recorded value| 12,827,800.50
+Minimum recorded value| 58,900.00
+Maximum recorded value| 286,500.00
+
+The dashboard uses currency-neutral formatting because the dataset does not establish a sufficiently reliable currency unit.
+
+Recorded sales value must not be interpreted automatically as realized or net revenue.
+
+3.6 Data Preservation
+
+All 100 records were retained, including the seven records classified as Cancelled.
+
+No records were removed merely because their delivery status was not Delivered or because their sale date was invalid.
+
+This approach preserves the distinction between data quality issues and business transaction status.
