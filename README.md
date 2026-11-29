@@ -438,3 +438,56 @@ porsche-sales-intelligence/
     └── filtered-table.png
 
 The screenshots are documentation evidence and should be added after capturing the actual published application.
+
+7. Limitations and Future Improvements
+
+7.1 Current Limitations
+
+The current implementation has some limitations:
+
+- The application operates entirely on the client side.
+- Sales records are embedded directly in the HTML file.
+- Chart.js depends on an external CDN and internet connectivity.
+- The dataset contains 24 invalid dates that cannot be reliably used in temporal analysis.
+- The dashboard represents only the supplied 100-record dataset and does not receive automatic updates.
+- The application does not provide authentication or role-based access control.
+
+7.2 Future Improvements
+
+Potential future improvements include:
+
+- Automated data ingestion and refresh.
+- Additional geographical analysis.
+- More advanced sales performance indicators.
+- Automated data quality monitoring.
+- Expanded testing across browsers and devices.
+- Accessibility improvements.
+- Backend integration for larger datasets.
+
+These improvements are possibilities for future versions and are not presented as existing features.
+
+8. Conclusion
+
+PORSCHE | SALES INTELLIGENCE demonstrates an end-to-end process of transforming a sanitized sales dataset into an interactive business intelligence application.
+
+The project combines data preparation, validation, analytical reasoning, AI-assisted development, frontend implementation, and public deployment.
+
+Its main contribution is not simply the creation of charts, but the process of defining business questions, preserving data integrity, validating calculations, and presenting information through an interactive interface.
+
+The project also demonstrates the importance of reviewing AI-generated solutions instead of accepting generated code without testing.
+
+Project Status: Published and manually functionally tested.
+
+Live Dashboard:
+https://josealexandresilvaqc.github.io/porsche-sales-intelligence/
+
+Source Repository:
+https://github.com/josealexandresilvaqc/porsche-sales-intelligence/
+
+---
+
+Author
+
+José Alexandre da Silva
+
+Developed as part of the DIO challenge: Criando uma Dashboard da Porsche com Agentes de IA.
